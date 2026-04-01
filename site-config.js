@@ -1,5 +1,5 @@
 window.ONION_SITE = {
-  repoUrl: "",
+  repoUrl: "https://github.com/svenhelps/joy-of-cutting-onions",
   analytics: {
     provider: "",
     gaMeasurementId: "",
