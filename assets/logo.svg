@@ -1,0 +1,15 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="160" rx="40" fill="#FFF5E8"/>
+  <path d="M80 22C58.5 38.6 48 61 48 84.5C48 108.8 62.8 126 80 134C97.2 126 112 108.8 112 84.5C112 61 101.5 38.6 80 22Z" fill="url(#paint0_radial)"/>
+  <path d="M80 36C65.4 48.3 58 65.5 58 84.5C58 103.8 69.7 117.7 80 122.8C90.3 117.7 102 103.8 102 84.5C102 65.5 94.6 48.3 80 36Z" stroke="#B86959" stroke-width="4"/>
+  <path d="M80 49C71 57.7 66.8 69.3 66.8 82.6C66.8 95.9 74.1 105.5 80 108.8C85.9 105.5 93.2 95.9 93.2 82.6C93.2 69.3 89 57.7 80 49Z" stroke="#B86959" stroke-width="3" stroke-linecap="round"/>
+  <path d="M118 35L129 46L90 92C87.4 95 84 96.7 80.4 96.7H74V90.3C74 86.8 75.2 83.5 77.7 80.9L118 35Z" fill="#F0C56E"/>
+  <path d="M118 35L129 46" stroke="#26170F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M81 74L99 54" stroke="#26170F" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 84) rotate(90) scale(55 46.8)">
+      <stop stop-color="#F7D8BF"/>
+      <stop offset="1" stop-color="#D98A72"/>
+    </radialGradient>
+  </defs>
+</svg>
